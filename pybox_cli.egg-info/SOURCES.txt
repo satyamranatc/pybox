@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+pybox/__init__.py
+pybox/cli.py
+pybox/pybox_bootstrap.py
+pybox_cli.egg-info/PKG-INFO
+pybox_cli.egg-info/SOURCES.txt
+pybox_cli.egg-info/dependency_links.txt
+pybox_cli.egg-info/entry_points.txt
+pybox_cli.egg-info/top_level.txt
